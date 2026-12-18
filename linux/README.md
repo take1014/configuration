@@ -15,6 +15,7 @@ cd configuration/linux
 | Docker | Docker CE / Buildx・Compose プラグイン / QEMU（`qemu-user-static` の binfmt）（`--nvidia` で NVIDIA Container Toolkit も） |
 | VS Code | 本体、`settings.json`、拡張機能（`anthropic.claude-code` を含む） |
 | Claude Code | CLI（`~/.local/bin` を `~/.bashrc` の PATH に追加。zsh があれば `~/.zshrc` にも追加）と、`CLAUDE.md` / サブエージェントの `~/.claude` への配置（[claude/README.md](../claude/README.md)） |
+| GitHub Copilot CLI | npm で `~/.local/bin/copilot` に配置（Node.js 22 以上が無ければそれも、[copilot/README.md](../copilot/README.md)）。WSL でも同じ手順で入ります |
 | vim | ソースからビルド（Python3 対応、`vi` は update-alternatives で vim に切り替え）、vim-plug、プラグイン、jellybeans |
 | dotfiles | `~/.bashrc` に `linux/.bashrc` を**追記**、zsh があれば `~/.zshrc` に `linux/.zshrc` を**追記**、`~/.tmux.conf` に `linux/.tmux.conf` を**コピー**（tmux / xsel も導入） |
 

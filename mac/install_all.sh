@@ -3,12 +3,15 @@ set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
 source ../common/lib.sh
 
-# mac setup: Claude Code (CLI) / vim (vim-plug + plugins) / VS Code settings + extensions / dotfiles (.zshrc, .tmux.conf)
+# mac setup: Claude Code (CLI) / GitHub Copilot CLI / vim (vim-plug + plugins) / VS Code settings + extensions / dotfiles (.zshrc, .tmux.conf)
 # Usage:
 #   ./install_all.sh
 
 # Install the CLI + set PATH + place CLAUDE.md / agents
 ../claude/install.sh
+
+# Install GitHub Copilot CLI with npm (+ Node.js 22+ if missing) into ~/.local
+../copilot/install.sh
 
 echo "== vim =="
 curl -fLo ~/.vim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim

@@ -48,6 +48,7 @@ cd raspi
 | | Linux | macOS | Windows | Raspberry Pi |
 |---|:-:|:-:|:-:|:-:|
 | Claude Code (CLI) | ✅ | ✅ | ✅ | ✅ (64bit OS) |
+| GitHub Copilot CLI | ✅ | ✅ | ✅ | - |
 | vim + プラグイン | ✅ (ソースビルド) | ✅ | ✅ | ✅ (apt) |
 | VS Code 設定 + 拡張機能 | ✅ (本体も) | ✅ | ✅ | - |
 | `~/.claude` (CLAUDE.md / agents) | ✅ | ✅ | ✅ | ✅ |
@@ -80,6 +81,7 @@ cd raspi
 | `raspi/` | Raspberry Pi 用セットアップ |
 | `common/` | セットアップスクリプト共通の関数（`lib.sh`: 追記・コピー、`lib.ps1`: コピー）: [common/README.md](common/README.md) |
 | `claude/` | Claude Code の設定 (`CLAUDE.md`、サブエージェント定義): [claude/README.md](claude/README.md) |
+| `copilot/` | GitHub Copilot CLI のインストール（Node.js 22 以上が無ければそれも）: [copilot/README.md](copilot/README.md) |
 | `vscode/` | VS Code の設定・拡張機能・Copilot Chat カスタムエージェント: [vscode/README.md](vscode/README.md) |
 
 ## フォント

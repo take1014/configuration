@@ -3,6 +3,7 @@
 ## 入るもの
 - Claude Code (CLI)（`~/.local/bin` を `~/.zshrc` の PATH に追加。`~/.bashrc` があればそちらにも追加）
 - Claude Code の設定（`CLAUDE.md` とサブエージェントを `~/.claude` に配置、詳細は [../claude/README.md](../claude/README.md)）
+- GitHub Copilot CLI（npm で `~/.local/bin/copilot` に配置、Node.js 22 以上が無ければそれも。詳細は [../copilot/README.md](../copilot/README.md)）
 - vim の設定（vim-plug、`.vimrc`、プラグイン、jellybeans カラースキーム。`:Ag` 用の `ag` は無ければ Homebrew で導入）
 - VS Code の `settings.json` と拡張機能（`anthropic.claude-code` を含む）
 - dotfiles: `~/.zshrc` に `mac/.zshrc` を**追記**（Homebrew のパスは `brew shellenv` で設定）、`~/.tmux.conf` に `linux/.tmux.conf` を**コピー**（tmux が無ければ Homebrew で導入）

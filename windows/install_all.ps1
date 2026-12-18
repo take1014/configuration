@@ -1,4 +1,4 @@
-# Windows setup: Claude Code (CLI) / vim (vim-plug + plugins) / VS Code settings + extensions
+# Windows setup: Claude Code (CLI) / GitHub Copilot CLI / vim (vim-plug + plugins) / VS Code settings + extensions
 # Usage (PowerShell):
 #   powershell -ExecutionPolicy Bypass -File .\install_all.ps1
 $ErrorActionPreference = 'Stop'
@@ -7,6 +7,9 @@ Set-Location $PSScriptRoot
 
 # Install the CLI + place CLAUDE.md / agents
 & "..\claude\install.ps1"
+
+# Install GitHub Copilot CLI with npm (+ Node.js 22+ if missing)
+& "..\copilot\install.ps1"
 
 Write-Host "== vim =="
 if (-not (Get-Command vim -ErrorAction SilentlyContinue)) {

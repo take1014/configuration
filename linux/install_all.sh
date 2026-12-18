@@ -3,7 +3,7 @@ set -uo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
 source ../common/lib.sh
 
-# Linux (Ubuntu) required setup: docker / VS Code / Claude Code / vim / dotfiles
+# Linux (Ubuntu) required setup: docker / VS Code / Claude Code / GitHub Copilot CLI / vim / dotfiles
 # Usage:
 #   ./install_all.sh              # the required components
 #   ./install_all.sh --nvidia     # also add the NVIDIA Container Toolkit to docker
@@ -79,6 +79,13 @@ install_claude() (
     set -euo pipefail
     # Install the CLI + set PATH + place CLAUDE.md / agents
     ../claude/install.sh
+)
+
+# ---------------------------------------------------------------- GitHub Copilot CLI
+install_copilot() (
+    set -euo pipefail
+    # Install the CLI with npm (+ Node.js 22+ if missing) into ~/.local
+    ../copilot/install.sh
 )
 
 # ---------------------------------------------------------------- vim
@@ -157,6 +164,7 @@ run() {
 run docker      install_docker
 run vscode      install_vscode
 run claude      install_claude
+run copilot     install_copilot
 run vim         install_vim
 run dotfiles    install_dotfiles
 
