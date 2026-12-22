@@ -62,13 +62,13 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 
 | エージェント | モデル | reasoning-effort | 役割 |
 |---|---|---|---|
-| `planner` | Opus 5.5 | high | 切り離せる設計・影響調査（普段の計画はメインの Plan エージェントで行う） |
-| `developer` | Sonnet 5.5 | medium | 方針が決まった、切り離せる・並列の実装 |
-| `reviewer` | Opus 5.5 | high | 重要・高リスクな変更のレビュー。依頼や仕様に照らして確認し、スタイルの指摘はしない |
+| `planner` | Opus 5.6 | high | 切り離せる設計・影響調査（普段の計画はメインの Plan エージェントで行う） |
+| `developer` | Sonnet 5.6 | medium | 方針が決まった、切り離せる・並列の実装 |
+| `reviewer` | Opus 5.6 | high | 重要・高リスクな変更のレビュー。依頼や仕様に照らして確認し、スタイルの指摘はしない |
 | `explorer` | Haiku 5.5 | medium | コードの調査 |
 | `worker` | Haiku 5.5 | low | 機械的な作業・コマンド実行と要約 |
-| `researcher` | Sonnet 5.5 | medium | Web 調査（検索語に個人情報やリポジトリ名を入れない） |
-| `debugger` | Opus 5.5 | high | 原因が分からないバグの原因特定（修正はしない） |
+| `researcher` | Sonnet 5.6 | medium | Web 調査（検索語に個人情報やリポジトリ名を入れない） |
+| `debugger` | Opus 5.6 | high | 原因が分からないバグの原因特定（修正はしない） |
 
 - 方針: 複数ファイルの作業はメインの Plan エージェントで計画し、難しい作業ではモデル選択画面で reasoning effort を上げます。サブエージェントは切り離せる作業・並列の作業・出力が多い作業に使い、数回で終わる作業は任せません。
 - Opus を使うエージェント（`planner` / `reviewer` / `debugger`）は、プレミアムリクエストの消費が大きくなります。

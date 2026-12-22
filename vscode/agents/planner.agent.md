@@ -1,7 +1,7 @@
 ---
 name: planner
 description: Read-only, self-contained design or impact analysis that can run separately from the main conversation (for example, in parallel).
-model: "Claude Opus 5.5 (copilot)"
+model: "Claude Opus 5.6 (copilot)"
 reasoning-effort: high
 tools: [read, search]
 ---

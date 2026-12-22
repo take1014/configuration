@@ -1,7 +1,7 @@
 ---
 name: developer
 description: Implement self-contained or parallel features, bug fixes, and tests when the scope and approach are clear; small or context-heavy changes are better done in the main conversation.
-model: "Claude Sonnet 5.5 (copilot)"
+model: "Claude Sonnet 5.6 (copilot)"
 reasoning-effort: medium
 tools: [read, search, edit, execute]
 ---

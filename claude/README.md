@@ -98,8 +98,8 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1 -Help          # オプ�
 ## 個人設定（`settings.json`）
 `settings.json` の内容は、公式の設定例と Trail of Bits の設定を参考にしています。インストール時に `~/.claude/settings.json` にマージされます（上記）。好みの設定（テーマ、自動圧縮の範囲など）は `~/.claude/settings.json` 側に書けば、そのまま残ります。
 
-- **モデル / effort**: メインは Opus / medium（Opus 5.5 の既定）。難しい作業は `/effort high`、長い自律的な作業は `/effort xhigh`、一回だけ深く考えさせたいときはプロンプトに `ultrathink` を入れます。`max` は考えすぎになりやすいので普段は使いません。
-- effort はモデルごとに `modelSettings.<モデルID>.effortLevel` で指定します（`/effort` で Enter を押すと自動で保存されます）。トップレベルの `effortLevel` は Opus 5.5 には効きません。`max` は保存できず、そのセッション限りです。新しいモデルに切り替えたときは、そのモデルIDで指定し直してください。
+- **モデル / effort**: メインは Opus / medium（Opus 5.6 の既定）。難しい作業は `/effort high`、長い自律的な作業は `/effort xhigh`、一回だけ深く考えさせたいときはプロンプトに `ultrathink` を入れます。`max` は考えすぎになりやすいので普段は使いません。
+- effort はモデルごとに `modelSettings.<モデルID>.effortLevel` で指定します（`/effort` で Enter を押すと自動で保存されます）。トップレベルの `effortLevel` は Opus 5.5 以降には効きません。`max` は保存できず、そのセッション限りです。新しいモデルに切り替えたときは、そのモデルIDで指定し直してください。
 - **advisor** は使いません（`advisorModel` は設定しない）。Opus のメインに付けられる advisor は Opus と Fable だけで、呼ばれるたびに会話全体をキャッシュなしで読み直すためです。リスクの高い変更は `reviewer` で確認します。
 - **permissions**: 「絶対にさせたくないこと」は `CLAUDE.md` ではなく設定で強制します（`CLAUDE.md` の指示は守られない場合があるため）。
   - `deny`: 秘密情報（`.env`・認証情報）の読み取り、`sudo`、強制 push。deny はどのモード（auto を含む）でも有効です。対象は `.env`・`.env.local`・`.env.*.local`・`.env.production`・`.env.development`・`.env.staging`・`.env.test` と `secrets/` で、`.env.example` などのひな形は読めるようにしています。
